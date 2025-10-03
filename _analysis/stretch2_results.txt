@@ -1,0 +1,31 @@
+============================================================
+STRETCH 2 ANALYSIS - SLASHDOT DATASET
+============================================================
+
+Graph Statistics:
+  Number of nodes (|V|): 82,168
+  Number of edges (|E|): 948,464
+
+Strongly Connected Components:
+  Total number of SCCs: 10,559
+  Size of largest SCC: 71,307
+
+SCC Size Distribution:
+  Size 1 (isolated nodes): 10,307 SCCs
+  Size 2-10: 251 SCCs
+  Size 11-100: 0 SCCs
+  Size >100: 1 SCCs
+
+Top 10 Largest SCC Sizes:
+  1. 71,307 nodes
+  2. 6 nodes
+  3. 6 nodes
+  4. 5 nodes
+  5. 5 nodes
+  6. 4 nodes
+  7. 4 nodes
+  8. 4 nodes
+  9. 4 nodes
+  10. 4 nodes
+
+============================================================
